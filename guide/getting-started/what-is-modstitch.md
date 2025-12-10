@@ -36,5 +36,4 @@ The module also handles tasks related to processing resources and managing mod m
 You can either follow from the Getting Started page to create a blank project, or take a look at some real-world examples of Modstitch being used:
 
 - [Controlify](https://github.com/isXander/Controlify)
-- [Sounds](https://github.com/IMB11/Sounds)
 - [ModstitchStonecutterTemplate](https://github.com/modstitch/modstitch-stonecutter-template)
